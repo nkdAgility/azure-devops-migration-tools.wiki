@@ -1,0 +1,12 @@
+{
+  "$type": "TfsNodeStructureOptions",
+  "Enabled": true,
+  "PrefixProjectToNodes": false,
+  "NodeBasePaths": null,
+  "AreaMaps": {
+    "$type": "Dictionary`2"
+  },
+  "IterationMaps": {
+    "$type": "Dictionary`2"
+  }
+}
